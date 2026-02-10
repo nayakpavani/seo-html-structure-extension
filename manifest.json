@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "SEO & Performance HTML Linter",
+  "version": "1.0.0",
+  "description": "Developer-focused Chrome extension that detects SEO and performance issues directly in the browser console.",
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
